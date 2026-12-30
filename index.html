@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Live Cyber Threat Map — Encryption-Enchanter</title>
+<meta name="description" content="Real-time cyberthreat map powered by the Kaspersky Cybermap widget, curated by Encryption-Enchanter (CUTZOO).">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 32px 16px 24px;
+  }
+  header { text-align: center; margin-bottom: 24px; }
+  h1 {
+    font-size: clamp(1.6rem, 4vw, 2.6rem);
+    color: #ff8c1a;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+  .subtitle { margin-top: 8px; color: #9da7b3; font-size: 1rem; }
+  .subtitle strong { color: #e6edf3; }
+  .map-wrap {
+    width: 100%;
+    max-width: 900px;
+    border: 1px solid #ff6a00;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 32px rgba(255, 106, 0, 0.25);
+    background: #000;
+  }
+  .map-wrap iframe { display: block; width: 100%; height: 640px; border: 0; }
+  @media (max-width: 640px) { .map-wrap iframe { height: 480px; } }
+  .note {
+    max-width: 900px;
+    margin-top: 20px;
+    color: #9da7b3;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    text-align: center;
+  }
+  footer { margin-top: 28px; text-align: center; color: #9da7b3; font-size: 0.9rem; }
+  footer a, .note a { color: #ff8c1a; text-decoration: none; }
+  footer a:hover, .note a:hover { text-decoration: underline; }
+  .motto { margin-top: 10px; font-style: italic; color: #e6edf3; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>🌍 Live Cyber Threat Map</h1>
+    <p class="subtitle">Real-time cyberthreats, watched by <strong>Encryption-Enchanter</strong> 🐺 CUTZOO</p>
+  </header>
+
+  <div class="map-wrap">
+    <!-- Kaspersky Cybermap widget (official embed) -->
+    <iframe width="900" height="640" src="https://cybermap.kaspersky.com/en/widget/dynamic/dark" frameborder="0" title="Kaspersky Cyberthreat Live Map" loading="lazy"></iframe>
+  </div>
+
+  <p class="note">
+    This map visualizes threats detected in real time by the Kaspersky Security Network —
+    malware, spam, web and mail antivirus detections, intrusion attempts and vulnerability scans.
+    It shows what Kaspersky's sensors see, not every attack on the internet.
+    Based on data from <a href="https://cybermap.kaspersky.com/">Kaspersky</a>.
+  </p>
+
+  <footer>
+    <a href="https://github.com/Encryption-Enchanter">← Back to Encryption-Enchanter on GitHub</a>
+    <p class="motto">Hunt the story. Fear the silence.</p>
+  </footer>
+</body>
+</html>
